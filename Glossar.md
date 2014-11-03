@@ -7,4 +7,4 @@
 *  Klubsprecher; FSR, usw
 
 
-**Task**: Eine Task entspricht einem (TODO-)Eintrag in der einem Event zugehörigen Taskliste/Aufgabenliste. Sie können weitere Informationen und Anhänge erhalten und Verantwortlichen zugeteilt werden.
+**Task**: Eine Task entspricht einem (TODO-)Eintrag in der einem Event zugehörigen Taskliste/Aufgabenliste. Sie kann weitere Informationen und Anhänge erhalten und Verantwortlichen zugeteilt werden.
