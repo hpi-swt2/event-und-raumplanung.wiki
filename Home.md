@@ -2,5 +2,5 @@ Welcome to the event-und-raumplanung wiki!
 
 # Overview
 
-* Glossar
-* User Storie Drafts
+* [Glossar|https://github.com/hpi-swt2/event-und-raumplanung/wiki/Glossar]
+* [User Storie Drafts|https://github.com/hpi-swt2/event-und-raumplanung/wiki/User-Story-Drafts]
