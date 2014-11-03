@@ -2,3 +2,5 @@
 
 * Eventable
 * HPI Schedule
+* Eventify
+* HERP
