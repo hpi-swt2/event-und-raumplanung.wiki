@@ -1,4 +1,4 @@
-= Name Brainstorming
+# Name Brainstorming
 
 * Eventable
 * HPI Schedule
