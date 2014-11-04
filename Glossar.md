@@ -26,5 +26,8 @@ Eine Rolle entspricht einem Nutzerprofile / Nutzergruppe im Zugriffsmanagement, 
 Eine Task entspricht einem (TODO-)Eintrag in der einem Event zugehörigen Taskliste/Aufgabenliste. Sie kann weitere Informationen und Anhänge erhalten und Verantwortlichen zugeteilt werden.
 
 #### Template
-Ein Template stellt eine Vorlage für Events dar, die beim Erstellen eines neuen Events wiederverwendet werden kann. 
+Ein Template stellt eine Vorlage für Events dar, die beim Erstellen eines neuen Events wiederverwendet werden kann.
+
+#### User
+Ein User stellt einen im System erfassten Benutzer dar. Wenn eingeloggt können diese (je nach Berechtigung) aktiv im System agieren (z.B. Räume buchen und Events erstellen). Sie können zudem passiv von anderen Usern referenziert werden (z.B. bei der Zuweisung einer Task oder dem Einrichten einer Notification für diesen User).   
 
