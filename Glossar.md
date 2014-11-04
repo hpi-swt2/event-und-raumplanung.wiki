@@ -5,7 +5,8 @@
 Eine Buchung bezeichnet eine konkrete Belegung eines Raumes. Beispiel: Das Event Mathe I Vorlesung hat zwei Mal pro Woche eine Buchung für den Hörsaal 1.
 
 #### Catering-Fähigkeit
-TODO ("Wie definieren wir das?" Rücksprache mit Kunde?)
+Beschreibt die *[Property](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Glossar#property)* eines Raumes in der Lage zu sein, von einem Caterer beliefert (z.B. bevorzugt Erdgeschoss) werden zu können und zum gemeinsamen Essen geeignet zu sein. 
+TODO ("Wie definieren wir das genau?" Rücksprache mit Kunde?)
 
 #### Equipment
 Das Equipment bezeichnet in einem Raum vorhandene Ausrüstungsgegenstände (z.B. Beamer, Leinwand, Whiteboard, Anzahl der Tische etc.). Jeder Raum verfügt über eine gewisse Menge von Equipment. 
