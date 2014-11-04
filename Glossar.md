@@ -15,3 +15,5 @@
 **Property**: Eine Property bezeichnet eine (relevante) Eigenschaft eines Raumes. Beispielhafte Eigenschaften sind das Fassungsvermögen, die Barrierefreiheit sowie die Möglichkeit eines Raumes *Catering-fähig* zu sein. Jeder Raum verfügt über eine gewisse Menge von Properties.  
 
 **Catering-fähig**: TODO ("Wie definieren wir das?" Rücksprache mit Kunde?)
+
+**Buchung / Booking**: Eine Buchung bezeichnet eine konkrete Belegung eines Raumes. Beispiel: Das Event Mathe I Vorlesung hat zwei Mal pro Woche eine Buchung für den Hörsaal 1.
