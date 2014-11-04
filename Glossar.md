@@ -1,19 +1,20 @@
 # Glossar
 
 
-#### Buchung / Booking
-Eine Buchung bezeichnet eine konkrete Belegung eines Raumes. Beispiel: Das Event Mathe I Vorlesung hat zwei Mal pro Woche eine Buchung für den Hörsaal 1.
+#### Booking
+A booking is a concrete occurance of an event. E.g. there is one Math lecture event taking place each Monday from 11:00 - 12:30. A booking is a single occurance of that event on a sole Monday.
 
 #### Catering-Fähigkeit
 Beschreibt die *[Property](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Glossar#property)* eines Raumes in der Lage zu sein, von einem Caterer beliefert (z.B. bevorzugt Erdgeschoss) werden zu können und zum gemeinsamen Essen geeignet zu sein. 
 TODO ("Wie definieren wir das genau?" Rücksprache mit Kunde?)
 
 #### Equipment
-Das Equipment bezeichnet in einem Raum vorhandene Ausrüstungsgegenstände (z.B. Beamer, Leinwand, Whiteboard, Anzahl der Tische etc.). Jeder Raum verfügt über eine gewisse Menge von Equipment. 
+An equipment is a concrete object available to a room. It can be either fixed or provided by the building service. A room can have multiple instances of certain equipment type (e.g. 10 tables, 20 chair, 1 projector, 1 whiteboard).
 
 #### Property
-Eine Property bezeichnet eine (relevante) Eigenschaft eines Raumes. Beispielhafte Eigenschaften sind die Barrierefreiheit sowie die Möglichkeit eines Raumes *[Catering-fähig](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Glossar#catering-f%C3%A4higkeit)* zu sein. Jeder Raum verfügt über eine gewisse Menge von Properties.  
-
+Unlike an equipment a property describes a certain ability or attribute of a room that is either present or not. 
+A room can have multiple properties but only one property of each type.
+Exmaple: Accessibility or the possibility to provider catering in the given room.
 
 #### Rolle / Role
 Eine Rolle entspricht einem Nutzerprofile / Nutzergruppe im Zugriffsmanagement, dem gewisse Berechtigungen erteilt werden. Avisierte Rollen:
@@ -27,7 +28,7 @@ Eine Rolle entspricht einem Nutzerprofile / Nutzergruppe im Zugriffsmanagement, 
 Eine Task entspricht einem (TODO-)Eintrag in der einem Event zugehörigen Taskliste/Aufgabenliste. Sie kann weitere Informationen und Anhänge erhalten und Verantwortlichen zugeteilt werden.
 
 #### Template
-Ein Template stellt eine Vorlage für Events dar, die beim Erstellen eines neuen Events wiederverwendet werden kann.
+A template contains reusable information for reoccurring events. For instance, all "Softskills Kolloquium" events need a speaker headset, a lecture hall etc. but is not strictly regulary.
 
 #### User
 Ein User stellt einen im System erfassten Benutzer dar. Wenn eingeloggt können diese (je nach Berechtigung) aktiv im System agieren (z.B. Räume buchen und Events erstellen). Sie können zudem passiv von anderen Usern referenziert werden (z.B. bei der Zuweisung einer Task oder dem Einrichten einer Notification für diesen User).   
