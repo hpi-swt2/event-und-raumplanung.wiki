@@ -1,5 +1,3 @@
-Welcome to the event-und-raumplanung wiki!
-
 # Overview
 
 * [Glossar](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Glossar)
