@@ -14,4 +14,4 @@
 
 **Property**: Eine Property bezeichnet eine (relevante) Eigenschaft eines Raumes. Beispielhafte Eigenschaften sind das Fassungsvermögen, die Barrierefreiheit sowie die Möglichkeit eines Raumes *Catering-fähig* zu sein. Jeder Raum verfügt über eine gewisse Menge von Properties.  
 
-**Catering-fähig*: TODO ("Wie definieren wir das?" Rücksprache mit Kunde?)
+**Catering-fähig**: TODO ("Wie definieren wir das?" Rücksprache mit Kunde?)
