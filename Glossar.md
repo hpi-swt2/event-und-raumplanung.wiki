@@ -32,3 +32,5 @@ Ein Template stellt eine Vorlage für Events dar, die beim Erstellen eines neuen
 #### User
 Ein User stellt einen im System erfassten Benutzer dar. Wenn eingeloggt können diese (je nach Berechtigung) aktiv im System agieren (z.B. Räume buchen und Events erstellen). Sie können zudem passiv von anderen Usern referenziert werden (z.B. bei der Zuweisung einer Task oder dem Einrichten einer Notification für diesen User).   
 
+#### Event
+Ein Event..
