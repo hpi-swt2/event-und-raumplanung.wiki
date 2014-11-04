@@ -11,7 +11,7 @@ TODO ("Wie definieren wir das?" Rücksprache mit Kunde?)
 Das Equipment bezeichnet in einem Raum vorhandene Ausrüstungsgegenstände (z.B. Beamer, Leinwand, Whiteboard, Anzahl der Tische etc.). Jeder Raum verfügt über eine gewisse Menge von Equipment. 
 
 #### Property
-Eine Property bezeichnet eine (relevante) Eigenschaft eines Raumes. Beispielhafte Eigenschaften sind die Barrierefreiheit sowie die Möglichkeit eines Raumes *Catering-fähig* zu sein. Jeder Raum verfügt über eine gewisse Menge von Properties.  
+Eine Property bezeichnet eine (relevante) Eigenschaft eines Raumes. Beispielhafte Eigenschaften sind die Barrierefreiheit sowie die Möglichkeit eines Raumes *[Catering-fähig](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Glossar#catering-f%C3%A4higkeit)* zu sein. Jeder Raum verfügt über eine gewisse Menge von Properties.  
 
 
 #### Rolle / Role
