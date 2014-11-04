@@ -4,7 +4,7 @@
 #### Buchung / Booking
 Eine Buchung bezeichnet eine konkrete Belegung eines Raumes. Beispiel: Das Event Mathe I Vorlesung hat zwei Mal pro Woche eine Buchung für den Hörsaal 1.
 
-#### Catering-fähig
+#### Catering-Fähigkeit
 TODO ("Wie definieren wir das?" Rücksprache mit Kunde?)
 
 #### Equipment
