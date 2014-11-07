@@ -9,5 +9,5 @@
 ## Remote ändern
 ```
 git remote remove origin
-git add origin git@github.com:TEAMFORK/event-und-raumplanung.git
+git remote add origin git@github.com:TEAMFORK/event-und-raumplanung.git
 ```
