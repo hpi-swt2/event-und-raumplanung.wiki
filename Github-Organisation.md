@@ -10,4 +10,7 @@
 ```
 git remote remove origin
 git remote add origin git@github.com:TEAMFORK/event-und-raumplanung.git
+
+# damit meldungen wie "your master-branch is 1 commit behind origin/master" angezeigt werden:
+git branch --set-upstream master origin/master
 ```
