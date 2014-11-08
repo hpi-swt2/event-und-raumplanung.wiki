@@ -1,6 +1,9 @@
 # Glossar
 
 
+#### Admin
+The admin is a configured user holding full rights for all available actions in the system. There should only be single admin in the system that is configured once via an email address.
+
 #### Booking
 A booking is a concrete occurance of an event. E.g. there is one Math lecture event taking place each Monday from 11:00 - 12:30. A booking is a single occurance of that event on a sole Monday.
 
