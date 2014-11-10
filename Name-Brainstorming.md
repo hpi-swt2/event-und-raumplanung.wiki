@@ -4,3 +4,4 @@
 * HPI Schedule
 * Eventify
 * HERP
+* Roommate
