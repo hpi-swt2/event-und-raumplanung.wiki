@@ -11,8 +11,11 @@ A booking is a concrete occurance of an event. E.g. there is one Math lecture ev
 Beschreibt die *[Property](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Glossar#property)* eines Raumes in der Lage zu sein, von einem Caterer beliefert (z.B. bevorzugt Erdgeschoss) werden zu können und zum gemeinsamen Essen geeignet zu sein. 
 TODO ("Wie definieren wir das genau?" Rücksprache mit Kunde?)
 
+#### Comment
+A comment is a short message written by a user. It is part of a commenting functionality for Tasks that enables users to ask questions about a specific task (e.g. "What exactly did you mean exactly with ...?", "Sorry, I won't be able to do this in time."). Each comment is associated to exactly one task.    
+
 #### Equipment
-An equipment is a concrete object available to a room. It can be either fixed or provided by the building service. A room can have multiple instances of certain equipment type (e.g. 10 tables, 20 chair, 1 projector, 1 whiteboard).
+An equipment is a concrete object available to a room. It can be either fixed or provided by the building service. A room can have multiple instances of certain equipment type (e.g. 10 tables, 20 chairs, 1 projector, 1 whiteboard).
 
 #### Property
 Unlike an equipment a property describes a certain ability or attribute of a room that is either present or not. 
