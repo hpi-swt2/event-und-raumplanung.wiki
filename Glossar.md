@@ -17,6 +17,9 @@ A comment is a short message written by a user. It is part of a commenting funct
 #### Equipment
 An equipment is a concrete object available to a room. It can be either fixed or provided by the building service. A room can have multiple instances of certain equipment type (e.g. 10 tables, 20 chairs, 1 projector, 1 whiteboard).
 
+###Involved
+A person is involved in an event if he/she is assigned to a task of that event, the creator of that event or a person responsible for a room in which the event occurs.
+
 #### Property
 Unlike an equipment a property describes a certain ability or attribute of a room that is either present or not. 
 A room can have multiple properties but only one property of each type.
