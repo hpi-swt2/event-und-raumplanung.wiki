@@ -5,3 +5,4 @@
 * [Git Organisation](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Github-Organisation)
 * [Name Brainstorming](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Name-Brainstorming)
 * [Issue timeline](https://github.com/hpi-swt2/event-und-raumplanung/wiki/Issue-timeline)
+* [User Flow Overview](https://github.com/hpi-swt2/event-und-raumplanung/wiki/User-Flow)
