@@ -27,6 +27,28 @@ Exmaple: Accessibility or the possibility to provider catering in the given room
 
 #### Right
 Rights describe what users are allowed to do. If a user doesn't have a certain right, he is not allowed to do the activity the right refers to.
+All users have the following rights:
+* Create events
+* View public events
+
+Furthermore there are rights users can only receive from the admin:
+* Create and delete rooms
+* Edit rooms
+* Approve events for a certain room
+* Create and delete equipment
+* Edit equipment
+* Create and delete room properties
+* Edit room properties
+* Assign equipment and room properties to a room
+* Create groups
+
+Users will have the following rights depending on the circumstances:
+* Edit and remove own events
+* Create, edit and remove tasks for own events
+* Assign tasks for own events to users or to groups
+* Mark task as done if assigned to the task
+* View private events only for event creator and invitees
+* Add and remove members of groups only by the group owner(s)
 
 #### Rolle / Role
 Eine Rolle entspricht einem Nutzerprofile / Nutzergruppe im Zugriffsmanagement, dem gewisse Berechtigungen erteilt werden. Avisierte Rollen:
