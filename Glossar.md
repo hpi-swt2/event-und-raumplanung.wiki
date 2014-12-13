@@ -40,7 +40,7 @@ Furthermore there are rights users can only receive from the admin:
 * Create and delete room properties
 * Edit room properties
 * Assign equipment and room properties to a room
-* Create groups
+* Create groups (the creator of a group becomes group owner as well)
 
 Users will have the following rights depending on the circumstances:
 * Edit and remove own events
@@ -48,6 +48,8 @@ Users will have the following rights depending on the circumstances:
 * Assign tasks for own events to users or to groups
 * Mark task as done if assigned to the task
 * View private events only for event creator and invitees
+* Add group owners only by the current group owner
+* Remove themselves from group owners if assigned
 * Add and remove members of groups only by the group owner(s)
 
 #### Rolle / Role
