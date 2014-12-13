@@ -26,7 +26,7 @@ A room can have multiple properties but only one property of each type.
 Exmaple: Accessibility or the possibility to provider catering in the given room.
 
 #### Right
-Rights describes what a users are allowed to do. If a user doesn't have a certain right, he is not allowed to do the activity the right refers to.
+Rights describe what users are allowed to do. If a user doesn't have a certain right, he is not allowed to do the activity the right refers to.
 
 #### Rolle / Role
 Eine Rolle entspricht einem Nutzerprofile / Nutzergruppe im Zugriffsmanagement, dem gewisse Berechtigungen erteilt werden. Avisierte Rollen:
