@@ -40,7 +40,6 @@ Furthermore there are rights users can only receive from the admin:
 * Create and delete room properties
 * Edit room properties
 * Assign equipment and room properties to a room
-* Create groups (the creator of a group becomes group owner as well)
 
 Users will have the following rights depending on the circumstances:
 * Edit and remove own events
